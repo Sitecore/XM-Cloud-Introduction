@@ -432,7 +432,9 @@ public class ApplicationFormViewComponent(
             && model.ContributionDate.Value >= model.CurrentSelection?.ApplicationsEnd.AddMonths(-_options.TimeFrameMonths)
             && model.ContributionDate.Value <= model.CurrentSelection.ApplicationsEnd)
         {
-            if (model.CurrentApplication?.Contributions.Count >= Convert.ToInt32(model.MaxContributions?.Value))
+            // Only enforce the maximum when adding a new contribution; editing an existing one doesn't change the count
+            if (!model.UpdateContributionId.HasValue
+                && model.CurrentApplication?.Contributions.Count >= Convert.ToInt32(model.MaxContributions?.Value))
             {
                 model.NextStep = ApplicationStep.Contributions;
                 await LoadProducts(model);
