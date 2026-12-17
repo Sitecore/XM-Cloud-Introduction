@@ -5,23 +5,25 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <CentralPackageFloatingVersionsEnabled>true</CentralPackageFloatingVersionsEnabled>
     <PlatformVersion>1.*</PlatformVersion>
-    <AspNetCoreSdkVersion>0.1.4</AspNetCoreSdkVersion>
+    <AspNetCoreSdkVersion>0.2.0</AspNetCoreSdkVersion>
   </PropertyGroup>
   <ItemGroup Label="Rendering Host Package References">
     <PackageVersion Include="Sitecore.AspNetCore.SDK.GraphQL" Version="$(AspNetCoreSdkVersion)" />
     <PackageVersion Include="Sitecore.AspNetCore.SDK.LayoutService.Client" Version="$(AspNetCoreSdkVersion)" />
     <PackageVersion Include="Sitecore.AspNetCore.SDK.Pages" Version="$(AspNetCoreSdkVersion)" />
     <PackageVersion Include="Sitecore.AspNetCore.SDK.RenderingEngine" Version="$(AspNetCoreSdkVersion)" />
-    <PackageVersion Include="System.ServiceModel.Syndication" Version="10.0.0" />
+    <PackageVersion Include="System.ServiceModel.Syndication" Version="10.0.16" />
     <PackageVersion Include="BuildWebCompiler2022" Version="1.14.15" />
     <PackageVersion Include="GraphQL.Client" Version="4.0.2" />
     <PackageVersion Include="GraphQL.Client.Serializer.Newtonsoft" Version="4.0.2" />
-    <PackageVersion Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.15" />
-    <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.15.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.16" />
+    <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
+    <!-- Direct reference pins the transitive dependency of Microsoft.IdentityModel.Tokens to a version without GHSA-jhxf-6qff-p2jg -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
     <PackageVersion Include="Okta.AspNetCore" Version="4.6.8" />
     <PackageVersion Include="Mvp.Selections.Client" Version="4.25.2" />
     <PackageVersion Include="Microsoft.ApplicationInsights.AspNetCore" Version="2.23.0" />
-    <PackageVersion Include="Markdig" Version="0.43.0" />
+    <PackageVersion Include="Markdig" Version="0.45.0" />
   </ItemGroup>
   <ItemGroup Label="Global Project Tooling">
     <GlobalPackageReference Include="StyleCop.Analyzers" Version="1.2.0-beta.556">
