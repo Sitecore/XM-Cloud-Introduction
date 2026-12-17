@@ -34,6 +34,7 @@
 		<PackageReference Include="Mvp.Selections.Client" />
 		<PackageReference Include="Okta.AspNetCore" />
 		<PackageReference Include="System.IdentityModel.Tokens.Jwt" />
+		<PackageReference Include="Microsoft.Bcl.Cryptography" />
 	</ItemGroup>
 
 </Project>
